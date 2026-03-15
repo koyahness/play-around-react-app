@@ -1,15 +1,25 @@
 import { useState, useEffect } from 'react';
-import './App.css';
+// import './App.css';
+import logo from './image_22.webp';
 
 
-const names = ["ghost", "slime", "dragon", "goblin"];
+const names = ["Ghost", "Slime", "Dragon", "Goblin"];
 
 function Greeting({ monster_name }) {
 
   return <div>
+
     <h1>Welcome to the monster fight zone! You will face the: {monster_name}</h1>
-    <h2 class="center">Are you ready?</h2>
-    <button class="center">Click to enter</button>
+
+    <>
+    {/* <h2 class="center">Are you ready?</h2> */}
+    {/* <button class="center">Click to enter</button> */}
+    </>
+
+    <>
+    <img src= {logo} alt="logo" className='fade-in'/>
+    </>
+    
     </div>
 }
 
