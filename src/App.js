@@ -7,7 +7,9 @@ const names = ["ghost", "slime", "dragon", "goblin"];
 function Greeting({ monster_name }) {
 
   return <div>
-    <h1>Hello, {monster_name}</h1>
+    <h1>Welcome to the monster fight zone! You will face the: {monster_name}</h1>
+    <h2 class="center">Are you ready?</h2>
+    <button class="center">Click to enter</button>
     </div>
 }
 
@@ -21,7 +23,7 @@ export default function App() {
       const interval = setInterval(() => {
         setIndex((prevIndex) => (prevIndex + 1) % names.length);
         setName(names[(index + 1) % names.length]);
-      }, 2000);
+      }, 200);
       return () => clearInterval(interval);
     }, [index]);
 
